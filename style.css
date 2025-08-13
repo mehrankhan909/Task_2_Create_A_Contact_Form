@@ -1,0 +1,138 @@
+/* Reset & Base */
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #fff;
+}
+
+.contact-container {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+/* Form Section */
+.form-section {
+    padding: 60px 20px;
+    background-size: cover;
+    background-position: center;
+}
+
+h2 {
+    font-size: 32px;
+    font-weight: bold;
+    margin-bottom: 20px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 20px;
+}
+
+label {
+    font-family: cursive;
+    font-size: 16px;
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+input, textarea {
+    padding: 20px 10px;
+    border: none;
+    border-bottom: 1px solid rgb(193, 193, 193);
+    border-radius: 2px;
+    font-size: 15px;
+    transition: all 0.4s ease;
+    background: rgba(255, 255, 255, 0.9);
+}
+
+input:focus, textarea:focus {
+    outline: none;
+    border-bottom: 1px solid rgb(17, 204, 129);
+}
+
+textarea {
+    resize: none;
+    height: 100px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+button.btn {
+    padding: 10px;
+    margin-top: 10px;
+    border: none;
+    border-radius: 2px;
+    width: 100%;
+    max-width: 300px;
+    height: 60px;
+    font-size: 17px;
+    background-color: #089c89;
+    color: #ffffff;
+    cursor: pointer;
+}
+
+.image-section {
+    display: none;
+    background-image: url("/images/contact.jpg");
+    background-size: cover;
+    background-position: center;
+}
+
+/* Mobile background image */
+@media screen and (max-width: 767px) {
+    .form-section {
+        background-image: url("/images/contact.jpg");
+        background-size: cover;
+        background-position: center;
+        height: 100vh;
+        padding: 60px 0px;
+    }
+
+    .form-section form {
+        background: white;
+        padding: 50px 30px;
+        height: 97%;
+    }
+    h2{
+        font-size: 40px;
+        font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+        text-align: center;
+        margin-bottom: 40px;
+        color: #1082a5;
+    }
+}
+
+/* Tablet & Desktop */
+@media screen and (min-width: 768px) {
+    .contact-container {
+        flex-direction: row;
+    }
+
+    .form-section {
+        flex: 1;
+        background: none;
+        padding: 60px;
+    }
+
+    .image-section {
+        display: block;
+        flex: 1;
+    }
+}
+
+/* Large Desktop */
+@media screen and (min-width: 1024px) {
+    .form-section {
+        padding: 80px;
+    }
+
+    h2 {
+        font-size: 36px;
+    }
+}
